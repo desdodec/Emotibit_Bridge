@@ -1,0 +1,14 @@
+# PPG Web Visualizer - Python Dependencies
+# Install with: pip install -r requirements_visualizer.txt
+
+# Core numerical computing
+numpy>=1.24.0
+
+# Signal processing (for future enhancements)
+scipy>=1.10.0
+
+# WebSocket server
+websockets>=11.0.3
+
+# OSC communication
+python-osc>=1.8.0

@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# Data files
+*.csv
+*.xlsx
+
+# Log files
+*.log
+
+# Analysis outputs
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup/safety copies
+safety_copies/
+*copy*.py
+*FIXED*.py
+*_optimized.py
+*_debugged*.py
+
+# Test/debug files
+osc_debug_test_environment.py
+osc_sniffer.py
+test_*.py
+diagnose_*.py
+check_*.py
+find_*.py
+investigate_*.py
+long_running_*.py
+missed_beat_*.py
+performance_*.py
+run_with_diagnostics.py
+search_*.py
+
+# Max/MSP build artifacts
+max/
+m4l/
+
+# Web visualizer (separate project)
+app.py
+static/
+visualizer/
+*.html
+*.js
+ppg_web_visualizer*.py
+
+# Old versions
+*_v2_*.py
+emotibit_capture_viz.py
+emotibit_ppg_live_source*.py
+emotibit_bridge_master*.py
+emotibit_ppg_ir_hr*.py
+emotibit_viz_tx.py
+emotibit_to_max_tx.py
+
+# Temporary files
+*.txt
+!requirements_visualizer.txt
